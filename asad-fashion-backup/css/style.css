@@ -529,64 +529,100 @@ nav a:hover {
 
 .contact-wrapper {
   display: grid;
-  grid-template-columns: 1fr 1.2fr;
-  gap: 50px;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 60px;
   max-width: 1200px;
   margin: auto;
+  align-items: start;
 }
 
 .contact-info {
   background: #111;
-  padding: 50px;
-  border-radius: 12px;
-  border-left: 4px solid #c89b58;
-  color: white;
+  padding: 45px;
+  border-radius: 15px;
+  color: #fff;
+  border-top: 4px solid #c89b58;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
 }
 
 .contact-info h3 {
-  font-size: 30px;
-  margin-bottom: 15px;
   color: #c89b58;
-}
-
-.contact-info p {
-  color: #ddd;
-  margin-bottom: 25px;
-  line-height: 1.8;
+  margin-bottom: 20px;
 }
 
 .contact form {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
+  background: #fff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+.input-group {
+  margin-bottom: 22px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #222;
 }
 
 .contact input,
 .contact textarea {
-  padding: 18px;
-  border: none;
-  outline: none;
+  width: 100%;
+  padding: 15px 18px;
+  border: 1px solid #ddd;
   border-radius: 8px;
   font-size: 15px;
+  background: #fafafa;
+  transition: all .3s ease;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+  border-color: #c89b58;
+  background: #fff;
+  box-shadow: 0 0 12px rgba(200,155,88,.15);
 }
 
 .contact textarea {
-  height: 200px;
+  min-height: 140px;
   resize: none;
 }
 
 .contact button {
+  width: 100%;
   background: #c89b58;
   color: white;
   border: none;
-  padding: 18px;
+  padding: 16px;
   border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
   cursor: pointer;
   transition: .3s;
 }
 
 .contact button:hover {
   background: #b88740;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+
+  .contact-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .contact form {
+    padding: 25px;
+  }
+
+  .contact-info {
+    padding: 25px;
+  }
 }
 
 /* ================= FOOTER ================= */
@@ -622,22 +658,25 @@ footer {
   margin-top: 20px;
 }
 
-.socials i {
-  width: 42px;
-  height: 42px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: #1d1712;
-  color: #c89b58;
-  border-radius: 50%;
-  cursor: pointer;
-  transition: .3s;
+.socials a{
+text-decoration:none;
 }
 
-.socials i:hover {
-  background: #c89b58;
-  color: white;
+.socials i{
+color:#c89b58 !important;
+background:#1d1712;
+width:42px;
+height:42px;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:50%;
+transition:.3s;
+}
+
+.socials i:hover{
+background:#c89b58;
+color:#fff !important;
 }
 
 .copyright {
@@ -1070,5 +1109,16 @@ footer {
   .testimonial-box h2 {
     font-size: 36px;
   }
+  .fa-facebook-f,
+.fa-instagram,
+.fa-linkedin-in{
+color:#c89b58 !important;
+}
+
+.fa-facebook-f:hover,
+.fa-instagram:hover,
+.fa-linkedin-in:hover{
+color:white !important;
+}
 
 }
